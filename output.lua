@@ -1,6 +1,4 @@
--- This File Was Deobfuscated in Synx
--- discord.gg/YfuMYewvcU
-
+-- Deobfuscated by Zen Hub
 local v1 = game:GetService("ReplicatedStorage")
 local v2 = require(v1.Effect.Container.Death)
 hookfunction(v2, function() end)
